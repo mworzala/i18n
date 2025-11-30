@@ -1,0 +1,22 @@
+[versions]
+jmh = '0.7.2'
+adventure = '4.25.0'
+caffeine = 'caffeine'
+
+[plugins]
+jmh = { id = 'me.champeau.jmh', version.ref = 'jmh' }
+
+[libraries]
+adventure-bom = { module = 'net.kyori:adventure-bom', version.ref = 'adventure' }
+
+adventure-api = { module = 'net.kyori:adventure-api' }
+
+adventure-text-minimessage = { module = 'net.kyori:adventure-text-minimessage' }
+
+adventure-text-serializer-plain = { module = 'net.kyori:adventure-text-serializer-plain' }
+adventure-text-serializer-legacy = { module = 'net.kyori:adventure-text-serializer-legacy' }
+
+caffeine = { module = 'com.github.ben-manes.caffeine:caffeine', version.ref = 'caffeine' }
+
+[bundles]
+adventure-text = ['adventure-text-minimessage', 'adventure-text-serializer-plain', 'adventure-text-serializer-legacy']
